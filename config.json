@@ -1,0 +1,59 @@
+{
+  "paper_speed_mm_s": 25.0,
+  "gain_mm_mV": 10.0,
+  "grid_pitch_search_px": [
+    7.0,
+    9.0
+  ],
+  "records": {
+    "A": {
+      "strict_tracing": false,
+      "printed_bpm": 96,
+      "crop_xyxy": [
+        76,
+        1375,
+        2004,
+        1534
+      ]
+    },
+    "B": {
+      "strict_tracing": false,
+      "printed_bpm": 93,
+      "crop_xyxy": [
+        108,
+        1295,
+        2018,
+        1485
+      ]
+    },
+    "C": {
+      "strict_tracing": true,
+      "printed_bpm": 80,
+      "crop_xyxy": [
+        76,
+        1385,
+        1990,
+        1548
+      ]
+    }
+  },
+  "filter_band_Hz": [
+    0.7,
+    35.0
+  ],
+  "butter_prototype_order": 3,
+  "decimation_demo_factor": 2,
+  "correlation_threshold": 0.47,
+  "peak_min_distance_s": 0.3,
+  "ref_tolerance_s": 0.05,
+  "target_pd": 0.95,
+  "target_pfa_per_negative_window": 0.05,
+  "target_median_time_error_ms": 20.0,
+  "max_offline_block_s": 20.0,
+  "kalman_q_s2": 0.0001,
+  "kalman_r_s2": 0.0004,
+  "seed": 241,
+  "min_peak_mV": 0.19,
+  "review_band_ratio_db": 10.0,
+  "review_print_difference_bpm": 3.0
+}
